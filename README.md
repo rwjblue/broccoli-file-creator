@@ -1,15 +1,18 @@
 # Broccoli's File Creator
 
-[![Build Status](https://travis-ci.org/rwjblue/broccoli-file-creator.svg?branch=master)](https://travis-ci.org/rjackson/broccoli-file-creator)
+[![CI](https://github.com/rwjblue/broccoli-file-creator/actions/workflows/ci.yml/badge.svg)](https://github.com/rwjblue/broccoli-file-creator/actions/workflows/ci.yml)
 
 ## Usage
 
 Create a file named `app/main.js` with "some content goes here":
 
 ```javascript
-let writeFile = require('broccoli-file-creator');
+import writeFile from 'broccoli-file-creator';
+
 let tree = writeFile('/app/main.js', 'some content goes here');
 ```
+
+This package is ESM only and needs Node 14.14 or newer.
 
 ## Documentation
 
@@ -42,9 +45,9 @@ I know, right?
 
 Running the tests:
 
-```javascript
-npm install
-npm test
+```sh
+pnpm install
+pnpm test
 ```
 
 ## License

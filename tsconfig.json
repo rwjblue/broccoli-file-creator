@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "declaration": true,
+    "strict": true,
+    "moduleResolution": "bundler",
+    "module": "es2022",
+    "sourceMap": true,
+    "target": "es2017",
+    "esModuleInterop": true,
+    "types": ["node"]
+  }
+}
